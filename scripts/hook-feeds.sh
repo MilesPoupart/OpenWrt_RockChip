@@ -57,7 +57,7 @@ clone_and_cleanup "luci/protocols/luci-proto-modemmanager" "immortalwrt" "luci" 
 
 # Add dufs
 clone_and_cleanup "luci/applications/luci-app-dufs" "immortalwrt" "luci" "use_default_branch" "applications/luci-app-dufs" "luci/applications/luci-app-dufs"
-clone_and_cleanup "packages/net/dufs" "immortalwrt" "packages" "use_default_branch" "net/dufs" "packages/net/dufs"
+# Keep dufs from the base packages feed; its Rust build rules match LEDE.
 
 # Add tmate
 git clone --depth=1 https://github.com/immortalwrt/openwrt-tmate
