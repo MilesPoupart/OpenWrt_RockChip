@@ -235,10 +235,8 @@ github_partial_clone brvphoenix wrtbwmon use_default_branch wrtbwmon wrtbwmon
 # Add luci-app-poweroffdevice
 git clone --depth=1 https://github.com/sirpdboy/luci-app-poweroffdevice
 
-# Add bandix; pin 0.12.12 to avoid the upstream "version null" update.
-git clone --depth=1 https://github.com/timsaya/openwrt-bandix || exit 1
-git -C openwrt-bandix fetch --depth=1 origin 0760d1f5b52d1a2317dfd171ab00fe6543a9a0c4 &&
-    git -C openwrt-bandix checkout --detach 0760d1f5b52d1a2317dfd171ab00fe6543a9a0c4 || exit 1
+# Add bandix
+git clone --depth=1 https://github.com/timsaya/openwrt-bandix
 git clone --depth=1 https://github.com/timsaya/luci-app-bandix
 
 # Add luci-theme
